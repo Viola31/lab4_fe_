@@ -16,7 +16,6 @@ ul, ol {
     transition: transform 0.3s ease, opacity 0.3s ease;
 }
 #extra-img {
-    width: 500px;
     display: block;
     margin-top: 10px;
     border-radius: 10px;
